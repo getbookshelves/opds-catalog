@@ -42,6 +42,7 @@ These libraries and publishers offer OPDS feeds you can add to your ebook reader
 |-----|----------|-------------|
 | [BookShelves](https://getbookshelves.app) | macOS, iOS | Built-in OPDS browser with Standard Ebooks catalog pre-configured |
 | [Calibre](https://calibre-ebook.com/) | Windows, macOS, Linux | Via "Get books" plugin and OPDS catalog browser |
+| [Glimshelf](https://glimshelf.com/opds) | iOS, iPadOS | Browses OPDS 1.x catalogs and downloads comics and ebooks for offline reading |
 | [KOReader](https://koreader.rocks/) | Linux, Android, E-ink | Full OPDS support with search |
 | [Librera](https://librera.mobi/) | Android | OPDS catalog browser built in |
 | [Thorium Reader](https://www.edrlab.org/software/thorium-reader/) | Windows, macOS, Linux | Full OPDS support from EDRLab |
