@@ -35,6 +35,7 @@ These libraries and publishers offer OPDS feeds you can add to your ebook reader
 | [ManyBooks](https://manybooks.net/) | `https://manybooks.net/opds/index.php` | 50,000+ free titles |
 | [Internet Archive](https://archive.org/) | `https://bookserver.archive.org/catalog/` | Massive digital library |
 | [OAPEN](https://www.oapen.org/) | `https://library.oapen.org/opds` | Open access academic books |
+| [Fireside Folio](https://firesidefolio.com/) | `https://firesidefolio.com/opds/catalog` | 79,000+ public domain and Creative Commons books, plus comics, classic magazines and puzzle books |
 
 ## OPDS-Compatible Ebook Reader Apps
 
